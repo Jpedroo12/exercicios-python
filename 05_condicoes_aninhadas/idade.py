@@ -10,5 +10,8 @@ elif idade == IDADE_MINIMA[0] or idade == IDADE_MINIMA[1]:
 
 else:
     print("Você não tem idade, não pode tirar a cnh.")
+set(('15','14','14','16'))
+
+
 
 
